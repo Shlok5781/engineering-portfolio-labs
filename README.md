@@ -29,6 +29,8 @@ Run the core tests from the repository root:
 for p in cloudscope pulsegrid docatlas eventflow; do (cd "$p" && python -m unittest -v); done
 ```
 
+To smoke-test all four HTTP APIs, stop any running demo servers and execute `python api_smoke.py` from the repository root. The script starts isolated copies of the labs on ports 8000–8003; existing local databases remain unchanged.
+
 ## Reproducibility
 
 The [results](results/) directory contains one recorded local execution of the benchmarks and API smoke checks. Runtime numbers depend on hardware, dependencies and workload; none are production-scale claims. CloudScope uses generated scenes, DocAtlas uses 10 authored passages and 20 questions, EventFlow benchmarks in-memory SQLite. PulseGrid's initial history is synthetic, while new checks perform real HTTP requests. No public website deployment is required.
