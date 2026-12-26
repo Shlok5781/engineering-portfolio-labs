@@ -14,3 +14,12 @@ Compare voxel sizes across 12 seeded frames. Intersection-over-union matching is
 python -c 'from engine import benchmark; print(benchmark())'
 ```
 The included KITTI binary loader is available as a utility, but no real KITTI/nuScenes dataset was tested. The next extension is dataset integration, oriented boxes, real-world validation and export to an annotation platform. No trained detector or GPU is required.
+
+## Pipeline walkthrough
+
+1. Generate a seeded scene with labeled reference boxes.
+2. Reduce point density with voxel sampling; remove the estimated ground plane.
+3. Group remaining points with DBSCAN and fit axis-aligned boxes to clusters.
+4. Match predicted and reference boxes once each using IoU.
+
+Try changing `voxel` and `eps` in `/api/detect?seed=17&voxel=0.25&eps=0.55`. Compare missed objects, false proposals and runtime. Large voxels may remove useful detail; large epsilon values may merge adjacent objects. Record results across several seeds, not just one.
