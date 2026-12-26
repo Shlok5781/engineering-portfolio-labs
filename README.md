@@ -1,6 +1,6 @@
 # Engineering Portfolio Labs
 
-Four original, AI-assisted prototypes prepared as a hands-on learning portfolio. No third-party repository was cloned or merely renamed. The implementations use standard open-source libraries and intentionally small, reproducible datasets. This initial version was generated with AI assistance; further independent review and extension are recommended before representing the work as independently authored.
+Four engineering prototypes focused on perception, service reliability, information retrieval and event processing. The implementations use standard open-source libraries and small, reproducible datasets.
 
 | Lab | Focus | Local port | Status |
 |---|---|---:|---|
@@ -33,6 +33,8 @@ for p in cloudscope pulsegrid docatlas eventflow; do (cd "$p" && python -m unitt
 
 The [results](results/) directory contains one recorded local execution of the benchmarks and API smoke checks. Runtime numbers depend on hardware, dependencies and workload; none are production-scale claims. CloudScope uses generated scenes, DocAtlas uses 10 authored passages and 20 questions, EventFlow benchmarks in-memory SQLite. PulseGrid's initial history is synthetic, while new checks perform real HTTP requests. No public website deployment is required.
 
-## Learning notes
+## Development and learning notes
+
+The initial implementations were generated with AI assistance from original designs, not copied or renamed from other repositories. Independent review and extension are recommended before representing the work as independently authored.
 
 Before interviews, run each project and explain its architecture, test strategy, limitations and how you would improve it. The initial prototypes do not establish independent authorship or production expertise.
