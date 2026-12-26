@@ -1,0 +1,18 @@
+[
+  {
+    "project": "cloudscope",
+    "http_and_api": "passed"
+  },
+  {
+    "project": "pulsegrid",
+    "http_and_api": "passed"
+  },
+  {
+    "project": "docatlas",
+    "http_and_api": "passed"
+  },
+  {
+    "project": "eventflow",
+    "http_and_api": "passed"
+  }
+]
