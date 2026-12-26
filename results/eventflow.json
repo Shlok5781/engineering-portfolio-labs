@@ -1,0 +1,26 @@
+[
+  {
+    "input": 1000,
+    "accepted": 1000,
+    "duplicates": 0,
+    "late": 0,
+    "ms": 5.78,
+    "rows_per_second": 173118.0
+  },
+  {
+    "input": 10000,
+    "accepted": 10000,
+    "duplicates": 0,
+    "late": 0,
+    "ms": 57.43,
+    "rows_per_second": 174140.0
+  },
+  {
+    "input": 50000,
+    "accepted": 50000,
+    "duplicates": 0,
+    "late": 0,
+    "ms": 301.16,
+    "rows_per_second": 166026.3
+  }
+]
