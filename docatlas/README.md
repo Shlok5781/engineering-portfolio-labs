@@ -10,3 +10,9 @@ python -c 'from engine import Index,DOCS,evaluate; print(evaluate(Index(DOCS)))'
 ```
 
 Optional local answer generation: install Ollama separately, run it, and pull qwen2.5:1.5b; select Local Ollama in the dashboard. If not installed, search results still work. Generation was not exercised in the build environment. Benchmark is a small authored fixture, not independent real-world evaluation. Next: document upload/chunking, larger holdout dataset, neural embeddings, and evaluation of grounding and latency.
+
+## Ranking experiment
+
+BM25 compares token matches, latent semantic retrieval ranks by similarity in a reduced TF-IDF space, and reciprocal rank fusion combines the two ranked lists. Compare all three through the dashboard or `GET /api/evaluate`.
+
+For a follow-up exercise, write new questions and relevance labels without consulting ranking results. Measure recall and reciprocal rank on those held-out questions. The recorded baseline shows equal Recall@3 across modes; it does not establish that fusion improves accuracy.
